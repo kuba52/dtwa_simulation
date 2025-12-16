@@ -16,8 +16,8 @@ pow = float(sys.argv[1].replace(',', '.'))
 q = float(sys.argv[2].replace(',', '.'))
 n_t = int(1e4)
 N = int(10**pow)
-T = 0.01#int(180*np.exp(0.76*pow)*0.01/q) if abs(q)<=1 else round(1.07*np.exp(1.16*pow),2)
-NT = 10#int(1e3)
+T = int(180*np.exp(0.76*pow)*0.01/q) if abs(q)<=1 else round(1.07*np.exp(1.16*pow),2)
+NT = int(1e5)
 dt = T/NT
 
 chi = 1/(2*N)
